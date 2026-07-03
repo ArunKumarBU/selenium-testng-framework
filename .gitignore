@@ -1,0 +1,9 @@
+# .gitignore - keeps generated/local files out of version control
+target/
+reports/
+logs/
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store

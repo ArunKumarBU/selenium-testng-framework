@@ -1,0 +1,200 @@
+<html>
+<head>
+<title>TestNG:  Firefox Regression</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Firefox Regression</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>24/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Jul 02 23:25:11 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>325 seconds (325211 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.swaglabs.tests.LoginTests.testValidLogin()'><b>testValidLogin</b><br>Test class: com.swaglabs.tests.LoginTests<br>Test method: TC-001: Login with valid credentials</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.LoginTests@306851c7</td></tr>
+<tr>
+<td title='com.swaglabs.tests.CartTests.testAddMultipleItems()'><b>testAddMultipleItems</b><br>Test class: com.swaglabs.tests.CartTests<br>Test method: TC-012: Add multiple products to the cart</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.CartTests@4879f0f2</td></tr>
+<tr>
+<td title='com.swaglabs.tests.LoginTests.testDataDrivenLogin()'><b>testDataDrivenLogin</b><br>Test class: com.swaglabs.tests.LoginTests<br>Test method: TC-005: Data-driven login validation<br>Parameters: standard_user, bad_pass, Username and password do not match</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.LoginTests@306851c7</td></tr>
+<tr>
+<td title='com.swaglabs.tests.E2ETests.testLogout()'><b>testLogout</b><br>Test class: com.swaglabs.tests.E2ETests<br>Test method: TC-019: Logout returns the user to the login page</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.E2ETests@354fc8f0</td></tr>
+<tr>
+<td title='com.swaglabs.tests.E2ETests.testFullPurchaseJourney()'><b>testFullPurchaseJourney</b><br>Test class: com.swaglabs.tests.E2ETests<br>Test method: TC-018: Full purchase journey - login to order confirmation</td>
+<td></td>
+<td>1</td>
+<td>com.swaglabs.tests.E2ETests@354fc8f0</td></tr>
+<tr>
+<td title='com.swaglabs.tests.LoginTests.testInvalidPassword()'><b>testInvalidPassword</b><br>Test class: com.swaglabs.tests.LoginTests<br>Test method: TC-002: Login with invalid password</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.LoginTests@306851c7</td></tr>
+<tr>
+<td title='com.swaglabs.tests.CheckoutTests.testSuccessfulCheckout()'><b>testSuccessfulCheckout</b><br>Test class: com.swaglabs.tests.CheckoutTests<br>Test method: TC-017: Complete checkout shows confirmation</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.CheckoutTests@47db5fa5</td></tr>
+<tr>
+<td title='com.swaglabs.tests.LoginTests.testLockedOutUser()'><b>testLockedOutUser</b><br>Test class: com.swaglabs.tests.LoginTests<br>Test method: TC-003: Login with locked-out user</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.LoginTests@306851c7</td></tr>
+<tr>
+<td title='com.swaglabs.tests.LoginTests.testDataDrivenLogin()'><b>testDataDrivenLogin</b><br>Test class: com.swaglabs.tests.LoginTests<br>Test method: TC-005: Data-driven login validation<br>Parameters: performance_glitch_user, secret_sauce, success</td>
+<td></td>
+<td>5</td>
+<td>com.swaglabs.tests.LoginTests@306851c7</td></tr>
+<tr>
+<td title='com.swaglabs.tests.ProductTests.testSortPriceLowToHigh()'><b>testSortPriceLowToHigh</b><br>Test class: com.swaglabs.tests.ProductTests<br>Test method: TC-007: Sort products by price low to high</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.ProductTests@12bcd0c0</td></tr>
+<tr>
+<td title='com.swaglabs.tests.CheckoutTests.testCheckoutValidation()'><b>testCheckoutValidation</b><br>Test class: com.swaglabs.tests.CheckoutTests<br>Test method: TC-015: Checkout blocked when buyer info is empty</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.CheckoutTests@47db5fa5</td></tr>
+<tr>
+<td title='com.swaglabs.tests.CartTests.testAddSingleItem()'><b>testAddSingleItem</b><br>Test class: com.swaglabs.tests.CartTests<br>Test method: TC-011: Add a single product to the cart</td>
+<td></td>
+<td>1</td>
+<td>com.swaglabs.tests.CartTests@4879f0f2</td></tr>
+<tr>
+<td title='com.swaglabs.tests.LoginTests.testDataDrivenLogin()'><b>testDataDrivenLogin</b><br>Test class: com.swaglabs.tests.LoginTests<br>Test method: TC-005: Data-driven login validation<br>Parameters: locked_out_user, secret_sauce, locked out</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.LoginTests@306851c7</td></tr>
+<tr>
+<td title='com.swaglabs.tests.E2ETests.testDirectUrlAccessBlocked()'><b>testDirectUrlAccessBlocked</b><br>Test class: com.swaglabs.tests.E2ETests<br>Test method: TC-020: Direct URL access without login is blocked</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.E2ETests@354fc8f0</td></tr>
+<tr>
+<td title='com.swaglabs.tests.CartTests.testCartPersistence()'><b>testCartPersistence</b><br>Test class: com.swaglabs.tests.CartTests<br>Test method: TC-014: Cart contents persist when continuing shopping</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.CartTests@4879f0f2</td></tr>
+<tr>
+<td title='com.swaglabs.tests.ProductTests.testAddFromDetailPage()'><b>testAddFromDetailPage</b><br>Test class: com.swaglabs.tests.ProductTests<br>Test method: TC-010: Add to cart from product detail page</td>
+<td></td>
+<td>1</td>
+<td>com.swaglabs.tests.ProductTests@12bcd0c0</td></tr>
+<tr>
+<td title='com.swaglabs.tests.LoginTests.testDataDrivenLogin()'><b>testDataDrivenLogin</b><br>Test class: com.swaglabs.tests.LoginTests<br>Test method: TC-005: Data-driven login validation<br>Parameters: standard_user, secret_sauce, success</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.LoginTests@306851c7</td></tr>
+<tr>
+<td title='com.swaglabs.tests.CheckoutTests.testOrderTotals()'><b>testOrderTotals</b><br>Test class: com.swaglabs.tests.CheckoutTests<br>Test method: TC-016: Order overview totals are mathematically correct</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.CheckoutTests@47db5fa5</td></tr>
+<tr>
+<td title='com.swaglabs.tests.ProductTests.testProductCount()'><b>testProductCount</b><br>Test class: com.swaglabs.tests.ProductTests<br>Test method: TC-006: Verify all six products are listed</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.ProductTests@12bcd0c0</td></tr>
+<tr>
+<td title='com.swaglabs.tests.ProductTests.testSortNameZToA()'><b>testSortNameZToA</b><br>Test class: com.swaglabs.tests.ProductTests<br>Test method: TC-008: Sort products by name Z to A</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.ProductTests@12bcd0c0</td></tr>
+<tr>
+<td title='com.swaglabs.tests.CartTests.testRemoveItemFromCart()'><b>testRemoveItemFromCart</b><br>Test class: com.swaglabs.tests.CartTests<br>Test method: TC-013: Remove an item from the cart</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.CartTests@4879f0f2</td></tr>
+<tr>
+<td title='com.swaglabs.tests.ProductTests.testProductDetailConsistency()'><b>testProductDetailConsistency</b><br>Test class: com.swaglabs.tests.ProductTests<br>Test method: TC-009: Product detail page shows matching name and price</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.ProductTests@12bcd0c0</td></tr>
+<tr>
+<td title='com.swaglabs.tests.LoginTests.testDataDrivenLogin()'><b>testDataDrivenLogin</b><br>Test class: com.swaglabs.tests.LoginTests<br>Test method: TC-005: Data-driven login validation<br>Parameters: problem_user, secret_sauce, success</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.LoginTests@306851c7</td></tr>
+<tr>
+<td title='com.swaglabs.tests.LoginTests.testEmptyCredentials()'><b>testEmptyCredentials</b><br>Test class: com.swaglabs.tests.LoginTests<br>Test method: TC-004: Login with empty credentials</td>
+<td></td>
+<td>0</td>
+<td>com.swaglabs.tests.LoginTests@306851c7</td></tr>
+</table><p>
+</body>
+</html>
